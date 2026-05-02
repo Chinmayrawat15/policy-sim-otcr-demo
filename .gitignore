@@ -1,0 +1,36 @@
+# --- secrets / env (never commit) ---
+.env
+.env.*
+*.env
+secrets.json
+credentials.json
+*.pem
+*.key
+*_credentials
+*_secret
+*.token
+
+# --- virtualenv / build ---
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# --- runtime / logs ---
+*.log
+.streamlit/secrets.toml
+/tmp/
+.cache/
+
+# --- OS junk ---
+.DS_Store
+Thumbs.db
+
+# --- editor ---
+.vscode/
+.idea/
+*.swp
